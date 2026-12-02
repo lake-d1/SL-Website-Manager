@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 167,
+  "bottomRow": 161,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -33,8 +33,8 @@
   "mobileRightColumn": 16,
   "mobileTopRow": 131,
   "needsErrorInfo": false,
-  "originalBottomRow": 161,
-  "originalTopRow": 157,
+  "originalBottomRow": 167,
+  "originalTopRow": 163,
   "overflow": "NONE",
   "parentColumnSpace": 30.25,
   "parentId": "op43a4znbo",
@@ -46,7 +46,7 @@
   "text": "{{Retrieve_an_order.data.customer_note}}",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 163,
+  "topRow": 157,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

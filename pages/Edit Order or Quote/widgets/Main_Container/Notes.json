@@ -3,7 +3,7 @@
   "animateLoading": true,
   "autoFocus": false,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 155,
+  "bottomRow": 149,
   "boxShadow": "none",
   "defaultText": "{{utils.notesValue()}}",
   "dynamicBindingPathList": [
@@ -41,7 +41,7 @@
   "mobileRightColumn": 25,
   "mobileTopRow": 137,
   "needsErrorInfo": false,
-  "originalBottomRow": 149,
+  "originalBottomRow": 155,
   "originalTopRow": 141,
   "parentColumnSpace": 30.25,
   "parentId": "op43a4znbo",
