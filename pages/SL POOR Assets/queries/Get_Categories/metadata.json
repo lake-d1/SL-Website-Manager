@@ -26,10 +26,6 @@
         {
           "key": "per_page",
           "value": "100"
-        },
-        {
-          "key": "page",
-          "value": "{{this.params.page}}"
         }
       ],
       "timeoutInMillisecond": 10000
@@ -41,17 +37,10 @@
       "name": "Wordpress APIs",
       "pluginId": "restapi-plugin"
     },
-    "dynamicBindingPathList": [
-      {
-        "key": "path"
-      },
-      {
-        "key": "queryParameters[1].value"
-      }
-    ],
+    "dynamicBindingPathList": [],
     "name": "Get_Categories",
     "pageId": "SL POOR Assets",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }

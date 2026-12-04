@@ -29,7 +29,7 @@
         },
         {
           "key": "page",
-          "value": "{{this.params.page}}"
+          "value": "1"
         }
       ],
       "timeoutInMillisecond": 10000
@@ -41,17 +41,10 @@
       "name": "Wordpress APIs",
       "pluginId": "restapi-plugin"
     },
-    "dynamicBindingPathList": [
-      {
-        "key": "path"
-      },
-      {
-        "key": "queryParameters[1].value"
-      }
-    ],
+    "dynamicBindingPathList": [],
     "name": "Get_Categories",
     "pageId": "BER Assets",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }
